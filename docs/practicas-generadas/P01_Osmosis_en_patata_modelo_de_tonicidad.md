@@ -106,8 +106,8 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 - **Nombre y apellidos:** Pablo Molano Sánchez
 - **Fecha real de realización:** 29/09/2026
 - **Grupo:** 2° Laboratorio clínico y biomédico
-- **Pareja de trabajo, si procede:** Trabajo individual
-- **Rol o tarea principal:** Técnico de laboratorio
+- **Pareja de trabajo, si procede:** Pareja: Diana Casas Canchado y Pablo Molano Sánchez
+- **Rol o tarea principal:** Preparación de disoluciones.
 - **Modalidad realmente realizada:** Demostración
 - **Código o descripción del material/dataset:** Patata del Carrefur Mérida
 
@@ -117,17 +117,17 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad asignada | [Completa] |
-| PNT, fuente o material docente consultado | [Completa; indica versión si consta] |
-| Equipo/material realmente utilizado | [Completa o «No aplica»] |
-| Medidas de seguridad aplicadas | [Completa o «No aplica»] |
-| Condición de los datos (real/simulada/documental) | [Completa] |
+| Autorización o modalidad asignada | Autorización asignada por el docente |
+| PNT, fuente o material docente consultado | Se ha seguido el procedimiento proporcionado en el cuaderno de prácticas |
+| Equipo/material realmente utilizado | Balanza, probeta, dos recipientes, agua destilada, sal, pinzas, papel de filtro, cucharilla,bata y guantes. |
+| Medidas de seguridad aplicadas | Uso correcto de EPI y gestión de residuos de acuerdo al procedimiento. |
+| Condición de los datos (real/simulada/documental) | Condición de datos reales. |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Al esperar 24 horas tras sumergir la patata en una disolución de agua destilada y sal, esta se hinchara debido a que sus células vegetales no se lisarán.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
