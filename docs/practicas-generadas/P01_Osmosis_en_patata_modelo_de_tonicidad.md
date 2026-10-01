@@ -162,7 +162,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_01_preparacion_medios.jpg`
 - **Texto alternativo:** Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.
 - **Pie de foto:** Preparación de 100 mL de disolución de NaCl al 5 % (m/v) y rotulado de ambos medios: agua destilada (hipotónico) y NaCl (hipertónico).
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se han preparado dos recipientes con las cantidades especificadas en las instrucciones de la práctica. Uno de los recipientes contiene agua destilada mezclada con sal y la otra contiene únicamente agua destilada.
 
 ![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/P01_01_preparacion_medios.jpg)
 
@@ -173,7 +173,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_02_corte_porciones.jpg`
 - **Texto alternativo:** Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.
 - **Pie de foto:** Corte con bisturí o cuchilla y regla de seis porciones de patata sin piel, con dimensiones aproximadas de 3 × 3 × 0,8 cm.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se han realizado una serie de cortes tomando referencia del tamaño especificado en las instrucciones de la práctica. Hemos dividido los trozos obtenidos en dos grupos de tres y los hemos asignado a los dos recipientes de agua.
 
 ![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/P01_02_corte_porciones.jpg)
 
@@ -184,7 +184,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_03_pesada_inmersion.jpg`
 - **Texto alternativo:** Pesada inicial de los grupos de patata e inmersión separada en cada medio.
 - **Pie de foto:** Registro de la masa inicial de cada grupo y colocación de tres porciones en cada recipiente, cubiertas por el medio correspondiente.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Hemos pesado los trozos de patata y hemos anotado la masa. A continuación hemos sumergido los trozos en los dos recipientes y los hemos aislado con parafilm.
 
 ![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01/P01_03_pesada_inmersion.jpg)
 
@@ -195,7 +195,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_04_retirada_pesada_final.jpg`
 - **Texto alternativo:** Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se han retirado los trozos de patata de los recipientes, se han secado con papel absorbente y se han pesado de nuevo.
 
 ![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/P01_04_retirada_pesada_final.jpg)
 
@@ -206,7 +206,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_05_comparacion_resultados.jpg`
 - **Texto alternativo:** Comparación final de las porciones y de las masas iniciales y finales en ambos medios.
 - **Pie de foto:** Comparación de los grupos tras la inmersión y de sus masas iniciales y finales; anota el cambio observado sin extrapolarlo fuera del modelo vegetal.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se han anotado los datos mostrados en la balanza portátil y los hemos comparados con los tomados en día anterior.
 
 ![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/P01_05_comparacion_resultados.jpg)
 
@@ -218,19 +218,19 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| La masa de los trozo de la solución hipotónica ha disminuido debido al paso de los días | Demasiado tiempo sumergido | Ninguna | Afectó a las medidas esperadas. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta el cambio de masa observado en patata mediante la ósmosis y la tonicidad de los medios hipotónico e hipertónico. Explica qué patrón respaldan los datos, usa los controles y evidencias, y reconoce que el tejido vegetal es solo un modelo conceptual. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+Los trozos de patata sumergidos han perdido parte de su peso debido al paso de los días. Las células vegetales de la patata se hincharían, alcanzando así su máxima presión de turgencia, pero pasado tanto tiempo, el exceso de presión osmótica sumado a la falta de aireación ha provocado la rotura de las membranas celulares. Debito a este suceso la patata ha perdido parte de su peso.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+No alcanzamos el objetivo esperado pero demostramos la razón del error.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -238,33 +238,33 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué parte del procedimiento te ha resultado más compleja y cómo lo solucionaste o afrontaste?
 
-   [Respuesta del alumnado]
+   Esta práctica no ha supuesto ninguna dificultad.
 
 **2. Interpretación:** ¿Qué ha ocurrido en la patata tras 24 horas en las diferentes soluciones? ¿Por qué?
 
-   [Respuesta del alumnado]
+   En nuestro caso han pasado 48 en lugar de 24 horas por lo que la patata ha experimentado otro cambio.
 
 **3. Conclusiones:** Relaciona los fenómenos osmóticos con el resultado de tu práctica.
-
-   [Respuesta del alumnado]
+Al hace una solución de agua destilada y sal, esta disponía de una mayor concentración. Debido a esto los trozos sumergido se hincharían, ya que las células vegetales se hincharían, aumentando así la masa de la patata.
+   
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica se basa en el mismo principio? Justifica o explica tu respuesta.
 
-   [Respuesta del alumnado]
+   La técnica hematológica que se basa en el mismo principio es la ósmosis. Consiste En un proceso natural de transporte pasivo donde un líquido disolvente pasa a través de una membrana semipermeable desde una zona de menor concentración de solutos hacia una mayor concentración, para equilibrar ambas partes.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P01` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 01/10/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja: Pablo Molano Sánchez y Diana Casas Canchado. |
+| Modalidad y origen de evidencia | Patata de Carrefur |
+| Materiales, equipo o fuente usados | Papel de filtro, agua destilada, sal, probeta, vasos de precipitados, papel absorbente, pinzas, balanza portátil y vidrio de reloj |
+| Controles | Colocación de materiales, organización del espacio de trabajo y correcta gestión de los residuos sobrantes. |
+| Resultado | Resultado erróneo, pero hemos obtenido una explicación adecuada. |
+| Interpretación | Las células se han hinchado demasiado, por lo que se han lisado y la masa de la patata ha disminuido. |
+| Incidencias y acciones | La masa de la patata ha disminuido pero los datos se han tomado de igual manera. |
+| Ruta de residuos | Completa: los trozos de patata se han desechado a la papelera junto con el papel de filtro ya que no suponen ningún riesgo. |
+| Estado de entrega | Entragado |
