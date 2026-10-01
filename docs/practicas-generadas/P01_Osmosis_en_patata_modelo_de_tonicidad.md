@@ -135,23 +135,23 @@ Al esperar 24 horas tras sumergir la patata en una disolución de agua destilada
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Identificación y procedencia | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Material, imagen o datos legibles | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Gestión de residuos generados | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Identificación y procedencia | Se ha observado una patata procedente del mercadona | Sí | No supone ningún riesgo de ningún tipo |
+| Material, imagen o datos legibles | Balanza portátil, papel de filtro, pinzas, papel absorbente, agua destilada, sal, vaso de precipitados y probeta. | Sí | Material necesario para realizar la práctica. |
+| Gestión de residuos generados | Se han desechado todos los residuos correctamente y en sus respectivos contenedores | Sí | Para evitar potenciales riesgos en el laboratorio. |
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Comentario |
 |---|---|---|
-| [Registro 1] | [Completa] | [Completa] |
-| [Registro 2] | [Completa] | [Completa] |
-| [Registro 3] | [Completa] | [Completa] |
+| Peso hipertónico inicial: 21,93 g/ Peso hipertónico final: 13,93 g  | La patata ha perdido peso debido a que la sal ha producido que las células vegetales de la patata se hinchen en vez de lisarse. | Es la reacción esperada al usar agua destilada con sal |
+| Peso hipotónico inicial: 19,64 g/ Peso hipotónico final: 17,92 g | El agua destilada sin sal no debería lisar las células vegetales de la patata en 24 horas. | En nuestro caso, al haber pasado 48 horas, las células vegetales han llegado a lisarse por lo que la patata no ha mantenido su peso, sino que ha disminuido su peso. |
+
 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
 
-[Escribe aquí el resultado principal.]
+El resultado no ha sido el esperado, debido al paso excesivo del tiempo. En lugar de 24 horas pasaron 48 horas, por lo que la presión osmótica ejercida en las células de la patata ha producido la rotura de las membranas celulares. Al romper la membrana celular el contenido intracelular se escapa al medio externo, provocando una pérdida neta de masa.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
