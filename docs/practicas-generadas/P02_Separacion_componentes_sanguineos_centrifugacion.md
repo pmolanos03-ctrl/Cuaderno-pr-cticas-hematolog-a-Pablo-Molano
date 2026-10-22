@@ -109,13 +109,13 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Pablo Molano Sánchez
+- **Fecha real de realización:** 6/10/2026
+- **Grupo:** 2°LCB
+- **Pareja de trabajo, si procede:** Pareja: Pablo Molano Sánchez y Diana Casas Canchado
+- **Rol o tarea principal:** Centrifugación de ma muestra
+- **Modalidad realmente realizada:** Muestra  real autorizada
+- **Código o descripción del material/dataset:** Muestra de sangre de paciente anónimo
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -123,10 +123,10 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización de muestra real y código anónimo | [Completa sin datos del donante] |
-| Procedimiento de centrifugación aplicado | [PNT local: código/versión/fecha; o protocolo OMS si no existe PNT] |
-| Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] |
-| Compatibilidad tubo–rotor–centrífuga | [Marca/referencia del tubo, modelo, rotor y adaptador] |
+| Autorización de muestra real y código anónimo | Autorización docente. E.001026048672 |
+| Procedimiento de centrifugación aplicado | Procedimiento de la OMS |
+| Evaluación de riesgos y bioseguridad | Sin riesgos y bioseguridad adecuada. |
+| Compatibilidad tubo–rotor–centrífuga | Compatible. |
 | RCF, tiempo, temperatura y freno aplicados | [Transcribe del PNT o del protocolo OMS si no existe; indica fuente] |
 | Protección, contención y gestión de residuos | [Completa o indica alternativa] |
 | Condición de los datos (real/simulada/documental) | [Completa] |
