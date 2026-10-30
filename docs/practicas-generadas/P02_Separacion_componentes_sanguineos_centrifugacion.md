@@ -127,15 +127,15 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 | Procedimiento de centrifugación aplicado | Procedimiento de la OMS |
 | Evaluación de riesgos y bioseguridad | Sin riesgos y bioseguridad adecuada. |
 | Compatibilidad tubo–rotor–centrífuga | Compatible. |
-| RCF, tiempo, temperatura y freno aplicados | [Transcribe del PNT o del protocolo OMS si no existe; indica fuente] |
-| Protección, contención y gestión de residuos | [Completa o indica alternativa] |
-| Condición de los datos (real/simulada/documental) | [Completa] |
+| RCF, tiempo, temperatura y freno aplicados | Tiempo de al menos 15 min y temperatura de entre 15–24 °C.  |
+| Protección, contención y gestión de residuos | Los residuos procedentes de esta práctica se desecharán según los protocolos específicos para dicha acción. |
+| Condición de los datos (real/simulada/documental) | Real. |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Se espera observar la muestra de sangre separada en tres componentes esenciales: Suero, parte leucocitaria y parte eritrocitaria. Todo ello después de a centrifugación.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
