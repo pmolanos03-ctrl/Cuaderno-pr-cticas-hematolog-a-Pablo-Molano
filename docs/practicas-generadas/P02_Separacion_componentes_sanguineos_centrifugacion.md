@@ -173,7 +173,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P02/P02_01_muestra_puesto.jpg`
 - **Texto alternativo:** Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.
 - **Pie de foto:** Muestra docente codificada y material preparado antes de la centrifugación; no deben aparecer etiquetas, nombres ni números de donación.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se observa el equipo que se va a utilizar para el trasvase de la muestra y el tubo de sangre.
 
 ![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/P02_01_muestra_puesto.jpg)
 
@@ -184,7 +184,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P02/P02_02_comprobacion_equipo.jpg`
 - **Texto alternativo:** Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.
 - **Pie de foto:** Verificación previa de integridad y compatibilidad del tubo de 16 × 100 mm, el adaptador y el rotor; identifica si los parámetros proceden del PNT local o de la referencia OMS.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** La imagen muestra la comprobación de la centrífuga y el modelo del aparato.
 
 ![Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.](../assets/P02/P02_02_comprobacion_equipo.jpg)
 
@@ -195,7 +195,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P02/P02_03_carga_centrifuga.jpg`
 - **Texto alternativo:** Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.
 - **Pie de foto:** Carga equilibrada según el manual del equipo; registra si la RCF y el tiempo proceden del PNT local o del protocolo OMS, sin fotografiar identificadores.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** La imagen muestra la disposición de los tubos de manera paralela en la centrifugadora.
 
 ![Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.](../assets/P02/P02_03_carga_centrifuga.jpg)
 
@@ -206,7 +206,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P02/P02_04_fases_separadas.jpg`
 - **Texto alternativo:** Tubo cerrado tras el giro con plasma, interfaz leucoplaquetaria si es visible y eritrocitos sedimentados.
 - **Pie de foto:** Aspecto de las fases después de detenerse el rotor; la capa leucoplaquetaria puede ser muy fina o no distinguirse con claridad.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se distinguen 3 fases en la muestra, demostrando la separación de sus componentes gracias a la centrifugación.
 
 ![Tubo cerrado tras el giro con plasma, interfaz leucoplaquetaria si es visible y eritrocitos sedimentados.](../assets/P02/P02_04_fases_separadas.jpg)
 
@@ -217,7 +217,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P02/P02_05_trasvase_plasma.jpg`
 - **Texto alternativo:** Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.
 - **Pie de foto:** Plasma transferido al tubo secundario con el mismo código anónimo; la pipeta se detuvo antes de aspirar la capa leucoplaquetaria o los eritrocitos.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Se observa el trasvase a otro tubo únicamente del plasma.
 
 ![Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.](../assets/P02/P02_05_trasvase_plasma.jpg)
 
@@ -229,19 +229,19 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | [Completa] | [Completa] | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Explica qué capas observaste en la muestra real con EDTA y cómo la centrifugación las separó. Relaciona la transferencia con la preservación de la interfaz celular, y distingue plasma de componentes transfusionales preparados mediante procesos validados. Separa observación e inferencia; no atribuyas esterilidad, ausencia de plaquetas ni utilidad clínica a la muestra.
 
-[Escribe aquí tu interpretación técnica.]
+Debido a la fuerza centrífuga, los componentes de la sangre se han separado por su densidad. De esta manera se podrán distinguir 3 capas diferentes con componentes separados. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si identificaste las fases y realizaste el trasvase previsto; respáldalo con registros y evidencias. Señala las desviaciones del PNT o del protocolo OMS aplicado, la calidad de la separación y por qué el resultado de aula no certifica un componente transfusional.
 
-[Escribe aquí tu conclusión.]
+Se logró identificar las fases y el trasvase con pipeta se llevó a cabo de manera correcta, evitando succionar la parte leucocitaria.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -249,33 +249,33 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso del manejo de la muestra o de la centrifugación exigió más cuidado y cómo comprobaste que se hizo correctamente? ¿Qué medidas de bioseguridad específicas aplicaste durante el destaponado de los tubos y el trasvase de líquidos?
 
-   [Respuesta del alumnado]
+   El procedimiento más complejo sería el trasvase de la muestra a otro tubo, ya que hay que hacerlo cuidadosamente para evitar tocar a capa leucocitaria con la pipeta. El trasvase de los líquidos se llevó a cabo sobre un papel de filtro.
 
 **2. Interpretación:** ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?
 
-   [Respuesta del alumnado]
+   Se diferencian 3 capas en la muestra: la capa más superficial es plasma, la intermedia está formada por leucocitos y plaquetas y la parte más baja de la muestra corresponde a los eritrocitos. El plasma tiene un color más rojizo debido a la hemolisis de las células, pero se puede diferenciar debido a la transparencia que presenta esta fase.
 
 **3. Conclusiones:** Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.
 
-   [Respuesta del alumnado]
+   La capa leucocitaria es más fina debido a que la cantidad de glóbulos blancos es significativamente menos a los demás componentes de la sangre. En el caso de que esta capa sea más gruesa de lo normal, puede significar que el sistema inmunitario esté respondiendo activamente a una enfermedad o estímulo o alteración interna. En el caso de que la muestra se hubiera recogido en un tubo sin anticoagulante no se podrían identificar las diferentes capas al centrifugar, ya que esta se coagularía.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica o preanalítica requiere separar plasma de células? Explica y justifica tu respuesta.
 
-   [Respuesta del alumnado]
+   Pruebas de hemostasia o coagulación para evaluar como coagula la sangre o fraccionamiento de hemocomponentes para la medicina transfusional.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 06/10/2026 |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja; Pablo Molano Sánchez y Diana Casas Canchado |
+| Modalidad y origen de evidencia | Muestra de sangre real autorizada |
+| Materiales, equipo o fuente usados | Papel de filtro, muestra de sangre, pipeta Pasteur, centrifugadora, tubo de ensayo y gradilla. |
+| Controles | Comprobación de los materiales y el aparato utilizado, todo en correcto estado |
+| Resultado | Resultado esperado y correcto de la prática |
+| Interpretación | Interpretación de los componentes de la muestra por separación e identificación de las fases observables. |
+| Incidencias y acciones | Sin incidencias |
+| Ruta de residuos | La muestra no se ha desechado por un posible uso en el futuro. La pipeta Pasteur se han desechado a un contenedor de residuos bilógicos al estar en contacto con la sangre. |
+| Estado de entrega | Entregado. |
