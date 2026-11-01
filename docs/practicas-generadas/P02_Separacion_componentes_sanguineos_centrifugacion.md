@@ -143,26 +143,26 @@ Se espera observar la muestra de sangre separada en tres componentes esenciales:
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Autorización, código anónimo y procedencia docente | [Completa] | [Sí / No / Parcial] | [Completa sin datos identificativos] |
-| Integridad del tubo y compatibilidad con rotor/adaptador | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Transferencia, residuos y descontaminación según procedimiento y evaluación | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Autorización, código anónimo y procedencia docente | Procedencia docente | Sí | Al ser una muestra procedente del docente se da por hecho que se trata de una muestra segura |
+| Integridad del tubo y compatibilidad con rotor/adaptador | Integridad en buen estado y compatible con el aparato | Sí  | El aparato funciona correctamente y el tubo no presenta ningún desperfecto |
+| Parámetros transcritos del PNT o protocolo OMS y equilibrado | Se han transferido los RPM y el tiempo de centrifugación| Sí | Con estos datos específicos se trabajará con la muestra|
+| Transferencia, residuos y descontaminación según procedimiento y evaluación | Descontaminación del espacio de trabajo y trato de la muestra como un residuo biológico. Limpieza y comprobación de la centrifugadora. | Sí | Los protocolos de gestión de residuos se llevan a cabo para asegurar un espacion de trabajo aséptico y libre de infecciones o contaminaciones.|
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | [Completa] | [Sin datos del donante] | [Real autorizada] | [Completa] |
-| Tubo, centrífuga, rotor y adaptador | [Completa] | [Marca/modelo] | [Real / alternativa] | [Completa] |
-| RCF, tiempo, temperatura y freno | [Completa] | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
-| Aspecto antes y después del giro | [Completa] | [Descripción visual] | [Real / imagen / simulación] | [Completa] |
-| Fases reconocidas y transferencia de plasma | [Completa] | [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
+| Código anónimo de muestra | E001026048672 | Sin daros del donante | Muestra procedente del banco de sangre | Real autorizada. |
+| Tubo, centrífuga, rotor y adaptador | En correcto estado | Tubo IBS SES/ Centrifugadora Natira 2645 | Real | El tubo y la centrifugadora no presentaban ningún error. |
+| RCF, tiempo, temperatura y freno | RPM 2000/3000 tiempo 15 min y temperatura 18º C | Rpm 2000 tiempo15 min y temp de 18º C| Protocolo OMS | Parámetros revisados en el protocolo OMS. |
+| Aspecto antes y después del giro | Se observan tres capas | Tres capas distintas: sobrenadante amarilla, intermedia blanca y sedimento rojo | Real. | Centrifugación exitosa y partes de la muestra observables a simple vista. |
+| Fases reconocidas y transferencia de plasma | Fase de plasma, leucocitaria y eritrocitaria | Transferencia con pipeta Pasteur del plasma. No se ha medido volumen| Real. | Se ha transferido el plasma con una pipeta, evitando tocar la parte leucocitaria. |
 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental. Incluye un esquema rotulado de las fases observadas e indica si la capa leucoplaquetaria se distinguió claramente.
 
-[Escribe aquí el resultado principal.]
+Se han obtenido mediante centrifugación tres capas separadas en la muestra. Se distingue la parte del plasma, la parte intermedia formada por leucocitos y la parte más baja compuesta por glóbulos rojos.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
