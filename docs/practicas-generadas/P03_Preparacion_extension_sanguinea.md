@@ -124,13 +124,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera microscopio u otros equipos realmente autorizados; si no usas ninguno, «No aplica»] |
-| Reactivos/materiales | [Portaobjetos, extensor, material de transferencia autorizado, muestra aprobada, guantes, antiséptico si procede y material de limpieza] |
+| Instrumental | 1. Papel de filtro/ 2. Portaobjetos/ 3. Capilares/ 4. Pipeta Pasteur/ 5. Muestra de sangre |
+| Equipos | Microscopio |
+| Reactivos/materiales | 1. Muestra de sangre aprobada/ 2. Extensor/ 3. Guantes/ 4. Bata/ 5. Papel de filtro |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Los portaobjetos utilizados como extensores y los capilares y las pipetas se clasificarán como residuos biológicos o infecciosos debito al contacto con la sangre. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,9 +140,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
+| Cálculos (si procede) | No se han realizado cálculos en esta práctica. |
+| Configuración de equipos (si procede) | Las muestras de sangre no se centrifugaron para esta práctica. |
+| Características del producto o resultado final | Extensión sanguínea visible, corta, sin estrías. El movimiento se hizo correctamente, pero la muestra se secaba y la extensión no salió como se esperaba. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
