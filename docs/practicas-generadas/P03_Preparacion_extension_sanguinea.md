@@ -216,7 +216,7 @@ Una extensión adecuada debería ser más larga, en forma de dedo y la terminaci
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-Se realizó la extensión y se llevo a cabo el procedimiento de forma correcta, ya que el movimiento fue bueno
+Se realizó la extensión y se llevo a cabo el procedimiento de forma correcta, ya que el movimiento fue bueno. A pesar de todo la sangre estaba un poco seca y la extensión quedo demasiado corta.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -224,33 +224,33 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 
 **1. Procedimiento:** ¿Qué decisiones sobre la técnica realizada (localización de la gota, volumen de la gota, inclinación del portaobjetos extensor, apoyo y fuerza del portaobjetos extensor, velocidad del movimiento extensor) influyeron más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
+   La decisión más influyente fue la velocidad de arrastre del portaobjetos, ya que las demás veces lo hacía demasiado rápido con la idea de hacer una extensión más fina, pero la mejor opción es hacer el movimiento no demasiado lento pero intermedio
 
 **2. Interpretación:** ¿Por qué es importante realizar una extensión correcta?
 
-   [Respuesta del alumnado]
+   El motivo es la visualización de las células, ya que en una muestra realizada correctamente se pueden ver más separadas. Por este motivo se pueden identificar más fácilmente.
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-   [Respuesta del alumnado]
+   La zona más importante de la extensión es la zona central o cuerpo. En esta zona las células se podrán identificar correctamente ya que se observarán separas para su diferenciación. En su parte final se vería demasiado separadas y en su parte inicial demasiado juntas.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
-   [Respuesta del alumnado]
+   Quizás el volumen de la gota de sangre. Una gota de un tamaño pequeño ya puede albergar una gran cantidad de células para el estudio.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 20/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Muestra anónima de banco de sangre. |
+| Materiales, equipo o fuente usados | Capilar, lanceta, portaobjetos (2), papel de filtro, bata y guantes. |
+| Controles | Instrumentos en buen estado y gestión de residuos realizada de manera correcta. |
+| Resultado | Extensión sanguínea un poco corta y cercana a la cabeza de la extensión (células muy apiladas) |
+| Interpretación | La extensión debe ser fina, en forma de dedo, acabada en forma de pluma y extendida por el portaobjetos.|
+| Incidencias y acciones | Secado de la gota de sangre pero buen movimiento y extensión válida. |
+| Ruta de residuos | Portaobjetos no dañados, por lo que se depositaron en una cubeta con lejía para su desinfección. |
+| Estado de entrega | Entregado. |
