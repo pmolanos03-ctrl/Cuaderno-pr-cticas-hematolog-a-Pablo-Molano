@@ -162,8 +162,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03/P03_02_identificacion.jpg`
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Se ve el portaobjetos rotulado con el nombre.
+- **Imagen del alumnado:** <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/3388bc35-0429-4f32-b98d-fb3518fbfc8a" />
+
 
 *Figura 2. Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.*
 
@@ -171,8 +172,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03/P03_03_gota_porta.jpg`
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Se deposita una gota de sangre en el portaobjetos.
+- **Imagen del alumnado:** <img width="535" height="350" alt="image" src="https://github.com/user-attachments/assets/35cb9ef4-bcaa-43a5-b19e-47523add8724" />
+
 
 *Figura 3. Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.*
 
@@ -180,8 +182,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03/P03_04_angulacion_extensor.jpg`
 - **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Se colocará el portaobjetos extensor en un ángulo de 30º aproximadamente y se arrastrara hacia atrás para recubrir todo el borde. Una vez recubierto el borde del extensor se arrastrará hacia delante a una velocidad media para completar la extensión de sangre.
+- **Imagen del alumnado:** <img width="678" height="452" alt="image" src="https://github.com/user-attachments/assets/bc2ee11f-b88e-4bf7-88ba-38e2817028ea" />
+
 
 *Figura 4. Observa cómo se apoya el borde del extensor sobre la gota con un ángulo de 30–45°.*
 
@@ -189,8 +192,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03/P03_05_extension_final.jpg`
 - **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Se puede observar la extensión sanguínea realizada. No ha salido perfecta debido al tiempo prolongado de la gota en el portaobjetos y esto ha producido que se seque.
+- **Imagen del alumnado:** <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/3194c000-b568-458a-94d7-c1a7f876a4da" />
+
 
 *Figura 5. Describe la extensión real obtenida y documenta sus características y defectos.*
 
@@ -200,19 +204,19 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| La extensión ha salido un poco corta y con un poco de acumulación de células a la hora de la visualización | La gota de sangre pudo haberse secado | Se observó la extensión al microscopio ya que era válida | La extensión no quedó como se esperaba, pero era válida. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Compara tus extensiones y justifica cuál presenta mejor calidad técnica y qué defectos observas. Relaciona la valoración con el origen de la sangre, la técnica y las evidencias. No formules diagnóstico ni afirmes validez clínica.
 
-[Escribe aquí tu interpretación técnica.]
+Una extensión adecuada debería ser más larga, en forma de dedo y la terminación con forma de pluma. Debería verse un poco más fina, no tan roja, ya que de esta forma las células aparecerán más separadas y su identificación será más fácil.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+Se realizó la extensión y se llevo a cabo el procedimiento de forma correcta, ya que el movimiento fue bueno
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
