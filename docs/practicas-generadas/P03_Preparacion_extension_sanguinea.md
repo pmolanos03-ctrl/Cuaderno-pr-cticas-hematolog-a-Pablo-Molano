@@ -152,8 +152,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P03/P03_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** En la fotografía se observa el instrumento que se utilizará para la obtención de muestra de sangre propia.
+- **Imagen del alumnado:** <img width="225" height="224" alt="image" src="https://github.com/user-attachments/assets/ed7ba0e4-9ab9-4e4d-aacc-0d8540d60602" />
+
 
 *Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
 
