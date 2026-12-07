@@ -281,7 +281,7 @@ La tinción panóptico rápido se realizó correctamente permitiendo obtener un 
 
 ¿En qué medida el procedimiento aplicado a tu frotis de P03 permitió alcanzar el objetivo de obtener una tinción valorable? Justifica tu valoración a partir del resultado observado y señala la limitación que más condicionó la conclusión.
 
-El procedimiento permitió alcanzar el objetivo de obtener una extensión sanguínea correctamente teñida 
+El procedimiento permitió alcanzar el objetivo de obtener una extensión sanguínea correctamente teñida y adecuada para su observación microscópica. Se consiguieron visualizar la mayoría de células gracias al contraste proporcionado por los colorantes.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -289,33 +289,33 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** Considerando que la técnica exige sumergir el portaobjetos 5 veces durante 1 segundo en cada uno de los tres reactivos, ¿qué consecuencias visuales tendría prolongar o reducir significativamente estos tiempos de inmersión?
 
-   [Respuesta del alumnado]
+   Si se prolongan demasiado los tiempos de inmersión, la tinción puede resultar excesiva y provocar una coloración demasiado intensa. Por lo contrario, si se reducen demasiado, la coloración puede ser insuficiente y dificultar la diferenciación de las células.
 
 **2. Interpretación:** Teniendo en cuenta que la eosina (Panóptico n.º 2) tiñe de rosáceo las estructuras básicas y el Panóptico n.º 3 tiñe de azulado las estructuras ácidas, ¿qué orgánulos o tipos celulares concretos presentes en la sangre se deberían ver con cada color?
 
-   [Respuesta del alumnado]
+   La eosina proporciona tonalidades rosadas a estructuras como la hemoglobina de los eritrocitos y los gránulos de los eosinófilos. Por otro lado, el colorante azul permite observar tonalidades azuladas en estructuras como los núcleos celulares debido a su contenido en ácidos nucleicos, y en determinados gránulos celulares.
 
 **3. Conclusiones:** Imagina que concluyes que el resultado anómalo se debió a que la sangre era antigua. ¿Qué pruebas o evidencias visuales de tu observación microscópica te permitieron descartar que el error estuviera en una mala ejecución de la extensión sanguínea inicial?
 
-   [Respuesta del alumnado]
+   Para valorar si el problema procedía de una mala ejecución del frotis inicial, habría que observar su distribución, grosor y uniformidad. Una extensión homogénea, con una zona de lectura adecuada y sin acumulaciones excesivas de células, indicaría una buena preparación inicial
 
 **4. Aprendizaje y transferencia:** ¿Qué paso específico del proceso manual (la realización del frotis inicial, tinción, observación) crees que debes seguir perfeccionando para asegurar el éxito en futuras extensiones sanguíneas?
 
-   [Respuesta del alumnado]
+  Considero que debo seguir perfeccionando la realización del frotis inicial, especialmente el control del grosor y la distribución de la muestra.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 20/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento |  |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | Kit de tinción de panóptico rápido, portaobjetos con frotis y microscopio. |
+| Controles | Se ha seguido el procedimiento de forma adecuada teniendo en cuenta los protocolos citados por el docente. |
+| Resultado | El resultado de la tinción ha sido el esperado y correcto. Sin embargo a la hora de la observación, no se han encontrado ni plaquetas ni eosinófilos. |
+| Interpretación | El resultado nos permite diferenciar las distintas células presentes en la muestra de sangre.   |
+| Incidencias y acciones | Dificultades en la observación a la hora de encontrar eosinófilos y plaquetas. |
+| Ruta de residuos | Papel absorbente tratado como residuo asimilable a urbano. |
+| Estado de entrega | Entregado. |
