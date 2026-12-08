@@ -140,7 +140,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:** Este tipo de tinción se utiliza principalmente en frotis de sangre o médula ósea, para analizar forma, cantidad y tipos de células sanguíneas.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Documenta los materiales y la preparación inicial de la actividad asignada.](../assets/P06/P06_01_preparacion.jpg)
@@ -151,7 +151,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_02_extension_sanguinea.jpg`
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
-- **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** La extensión procede de una gota de sangre del Banco de Sangre. Se pueden distinguir las tres partes y  tiene un grosor adecuado.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.](../assets/P06/P06_02_extension_sanguinea.jpg)
@@ -162,7 +162,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_03_adicion_may_grunwald.jpg`
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
-- **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se aplica el colorante de May-Grunwald y se espera entre 2-3 min.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.](../assets/P06/P06_03_adicion_may_grunwald.jpg)
@@ -173,7 +173,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea teñida y seca, preparada para su observación microscópica.
-- **Pie de foto:** [Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa la extensión de un color azulado. La imagen procede en Internet ya que fallé a la hora de hacer la fotografía en el momento adecuado.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Extensión sanguínea teñida y seca, preparada para su observación microscópica.](../assets/P06/P06_04_extension_tenida.jpg)
@@ -184,7 +184,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_05_eritrocitos.jpg`
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se ven de color rosado. Se diferencian bien ya que también carecen de núcleo.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
@@ -195,7 +195,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se distinguen fácilmente, ya que presentan un núcleo multilobulado.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
@@ -206,7 +206,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_07_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Son difíciles de encontrar, por lo que no se han encontrado en esta extensión. Se distinguen bien ya que presentan un núcleo bilobulado y sus gránulos se ven rojizos o anaranjados.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
@@ -217,7 +217,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_08_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se distinguen gracias a que sus núcleo está ocultado por una gran cantidad de gránulos de un color violeta oscuro y son redondeados.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
@@ -228,7 +228,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Son grades y su núcleo es grueso, lo que lo diferencia de otros tipos de leucocitos como los neutrófilos.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
@@ -239,7 +239,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se diferencian gracias a que su núcleo ocupa la mayor parte del citoplasma.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
