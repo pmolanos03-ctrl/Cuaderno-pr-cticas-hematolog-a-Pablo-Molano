@@ -129,8 +129,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | No se ha realizado cálculos en esta práctica. |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Configuración de equipos (si procede) | Se ha utilizado un microscopio óptico para la observación de las estructuras en la muestra. Se han utilizado todos los campos (4x, 10X y 40X). |
+| Características del producto o resultado final | Se han encontrado diferentes elementos formes de la sangre como eritrocitos y diferentes tipos de leucocitos.|
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
