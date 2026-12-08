@@ -266,13 +266,12 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-[Escribe aquí tu interpretación técnica.]
-
+La tinción permitió observar los elementos formes de la sangre y valorar la calidad de la extensión. Como no se conoce el anticoagulante utilizado, no se puede descartar que haya influido en el resultado, por lo que esta posible interferencia debe tenerse en cuenta al interpretar las observaciones.
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
 
-[Escribe aquí tu conclusión.]
+Sí, la tinción de Giemsa permitió valorar la calidad técnica de la extensión y observar las estructuras celulares. Al compararla con el panóptico rápido, ambas técnicas permiten diferenciar los elementos sanguíneos, aunque presentan diferencias en la intensidad y tonalidad de los colores. Giemsa ofrece una coloración más detallada que facilita la observación de la morfología celular.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -280,34 +279,34 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
 
-   [Respuesta del alumnado]
+  Diría que fue la calidad de la tinción, ya que el tiempo de exposición y la correcta aplicación de los colorantes afectan directamente a la intensidad y diferenciación de las estructuras. Una tinción adecuada permite observar con mayor claridad la morfología de las diferentes células.
 
 **2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
 
-   [Respuesta del alumnado]
+   Se diferencian por el color que adquieren al microscopio: las estructuras que fijan la eosina presentan tonos rosados o rojizos, mientras que las que fijan colorantes básicos adquieren tonos azulados o violetas. Esto se debe a sus propiedades químicas: la eosina se une a estructuras con carga positiva, mientras que los colorantes básicos se unen a estructuras con carga negativa, como los ácidos nucleicos. Por ello, cada colorante tiene mayor afinidad por determinadas estructuras celulares.
 
 **3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
 
-   [Respuesta del alumnado]
+   La tinción de Giemsa permite diferenciar claramente las estructuras celulares gracias a su afinidad por distintos colorantes, resaltando especialmente los núcleos y el material genético de los parásitos. Esto facilita detectar parásitos intra y extracelulares en sangre periférica, como Plasmodium, y distinguirlos de las células sanguíneas. Por ello, es una técnica muy útil para el diagnostico de enfermedades parasitarias.
 
 **4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
 
-   [Respuesta del alumnado]
+   Se deben utilizar bata, guantes y gafas de protección, trabajar en una zona bien ventilada y evitar el contacto o inhalación de los reactivos, especialmente del metanos, por su toxicidad e inflamabilidad. En cuanto a los residuos, los restos de colorantes y metanol deben depositarse en los contenedores específicos para residuos químicos, sin verterlos al desagüe. El material contaminado debe eliminarse siguiendo las normas de bioseguridad del laboratorio.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P05` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 28/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Real autorizada |
+| Origen de sangre y anticoagulante | Banco de Sangre de Extremadura |
+| Materiales, equipo o fuente usados | Microscopio, portaobjetos, puente de tinción, cubeta de vidrio, kit de tinción Giemsa, sangre del Banco de Sangre de Extremadura, frotis de sangre. |
+| Controles | Se siguen los procedimientos explicados en las instrucciones de la práctica. |
+| Resultado | Se utiliza un microscopio óptico para la observación de la muestra y se diferencian algunos elementos formes de la sangre. |
+| Interpretación | La tinción de Giemsa es bastante útil para distinguir los elementos de la sangre pero al no saber el anticoagulante utilizado puede haber interferencias. |
+| Incidencias y acciones | No se detectaron incidencias.|
+| Ruta de residuos | Restos de tinción desechados a un contenedor de residuos específicos / Portaobjetos llevados a remojo en lejía / Papel de filtro desechado como residuo asimilable a urbano. |
+| Estado de entrega | Entregado |
