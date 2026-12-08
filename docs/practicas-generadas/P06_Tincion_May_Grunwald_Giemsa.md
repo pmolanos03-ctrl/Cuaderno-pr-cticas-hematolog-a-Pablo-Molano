@@ -96,13 +96,13 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Pablo Molano Sánchez 
+- **Fecha real de realización:** 10/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual.
+- **Rol o tarea principal:** Preparación del frotis tinción del mismo.
+- **Modalidad realmente realizada:** Real autorizada.
+- **Código o descripción del material/dataset:** Muestra de sangre procedente del Banco de Sancgre.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -112,13 +112,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | 1. Portaobjetos / 2. Capilar / 3. Puente de tinción / 4. Cubeta de vidrio /   |
+| Equipos | Microscopio óptico.|
+| Reactivos/materiales | 1. Agua destilada / 2. Sangre del Banco de Sangre / 3. Kit de tinción: colorantes May-Grunwald y Giemsa.|
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| 1. Restos de tinción   | 1. Químicos: contenedor especializado. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -128,7 +128,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
+| Cálculos (si procede) | No se ha realizado cálculos en esta práctica. |
 | Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
 | Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
 
