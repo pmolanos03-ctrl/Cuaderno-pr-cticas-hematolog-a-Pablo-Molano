@@ -250,7 +250,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** En la imagen podemos observar que las plaquetas se ven como pequeños puntos de color violeta oscuro.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
@@ -261,7 +261,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_12_gestion_residuos_colorantes.jpg`
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Los restos de colorante se desecharán a un contenedor específico para residuos químicos.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P06/P06_12_gestion_residuos_colorantes.jpg)
@@ -272,7 +272,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No | No | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -280,9 +280,10 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
+| Eritrocitos | Color rosado | La eosina se une a componentes básicos de la hemoglobina. |
+| Neutrófilos | Núcleo violeta y gránulos lilas | Los colorantes básicos tiñen los ácidos nucleicos y la mezcla de colorantes produce tonalidades suaves en los gránulos. |
 
-[Continúa la tabla si es necesario.]
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
