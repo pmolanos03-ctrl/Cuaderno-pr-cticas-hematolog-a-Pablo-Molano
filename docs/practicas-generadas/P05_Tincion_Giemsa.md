@@ -172,7 +172,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
-- **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
+- **Pie de foto:** La imagen es propia. No aparecen algunos equipos como el microscopio o el kit de tinción. Podemos observar diferentes materiales, tanto para realizar el frotis como para el proceso de tinción.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
@@ -183,7 +183,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su procedencia y si la imagen es propia o docente.]
+- **Pie de foto:** Rotularemos el frotis con el nombre del propietario. La sangre con la que se realizó la extensión es del banco de sangre.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/P05/P05_02_extension_previa.jpg)
@@ -194,7 +194,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_03_preparacion_Giemsa.jpg`
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
-- **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
+- **Pie de foto:** La preparación está autorizada. La imagen está sacada de Internet, ya que fallamos al hacerla durante la práctica.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se preparó la solución.]
 
 ![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
@@ -205,7 +205,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_04_fijacion_metanol.jpg`
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
-- **Pie de foto:** [Indica si la imagen documenta una ejecución real, una demostración o material docente autorizado.]
+- **Pie de foto:** La imagen documenta una ejecución real en la que se utiliza el fijador.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
 
 ![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
@@ -216,7 +216,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_05_aplicacion_Giemsa.jpg`
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
-- **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
+- **Pie de foto:** La imagen documenta un procedimiento real.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
 
 ![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
@@ -227,7 +227,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_06_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
-- **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
+- **Pie de foto:** Se observa la extensión de un color azulado oscuro.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se obtuvo esta preparación.]
 
 ![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
@@ -238,7 +238,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_07_eritrocito_plaquetas.jpg`
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
-- **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
+- **Pie de foto:** Se pueden observar eritrocitos y plaquetas en el microscopio utilizando el aumento 40x.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
 
 ![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
@@ -249,7 +249,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_08_leucocitos.jpg`
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
-- **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
+- **Pie de foto:** Se pueden distinguir diferentes tipos de leucocitos como monocitos, linfocitos y neutrófilos. No se distinguen basófilos o eosinófilos en la observación en 40x.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
 
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
@@ -260,7 +260,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No | No | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
