@@ -282,6 +282,10 @@ A partir de la preparación observada, indica qué células o estructuras celula
 |---|---|---|
 | Eritrocitos | Color rosado | La eosina se une a componentes básicos de la hemoglobina. |
 | Neutrófilos | Núcleo violeta y gránulos lilas | Los colorantes básicos tiñen los ácidos nucleicos y la mezcla de colorantes produce tonalidades suaves en los gránulos. |
+| Basófilos | Núcleo violeta y gránulos azul oscuro | Sus gránulos contienen componentes ácidos que presentan afinidad por los colorantes básicos. |
+| Linfocitos | Núcleo violeta y citoplasma azul claro | Los ácidos nucleicos del núcleo atraen los colorantes básicos y el citoplasma presenta afinidad variable. |
+| Monocitos | Núcleo violeta y citoplasma azul grisáceo | La coloración depende de los componentes celulares y de la afinidad por los colorantes básicos. |
+| Plaquetas | Violeta | Los colorantes permiten resaltar sus gránulos y diferenciarlos de los eritrocitos. |
 
 
 
@@ -289,7 +293,7 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 Concluye qué ventajas e inconvenientes observas en la tinción de May-Grünwald-Giemsa con respecto a la tinción de Giemsa. Basa la comparación en la preparación realizada, el contraste y la diferenciación de los elementos formes, la secuencia de trabajo y cualquier limitación o incidencia observada. Distingue tus observaciones de la información teórica.
 
-[Escribe aquí tu conclusión comparativa.]
+La tinción de May-Grünwald-Giemsa permite obtener un buen contraste y diferenciar los elementos formes de la sangre gracias a la combinación de dos colorantes. Frente a la tinción de Giemsa, presenta ventaja de incorporar una fijación inicial con metanos mediante May-Günwald, aunque requiere controlar correctamente los tiempos y realizar más pasos. La calidad final depende de la preparación y de la correcta ejecución del procedimiento.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -297,19 +301,19 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Control del tiempo de fijación y tinción:** ¿Cómo afectó el tiempo exacto de exposición al colorante May-Grünwald (fijación con metanol) a la adherencia de la muestra o al contraste final?
 
-   [Respuesta del alumnado]
+   El tiempo de exposición al May-Günwald es importante porque permite fijar las células mediante el metanos y conservar su morfología. Un tiempo inadecuado puede alterar la adherencia de la muestra o producir una tinción con poco contraste.
 
 **2. Interpretación. Identificación de agregados plaquetarios vs. inclusiones:** Si detectas acumulaciones violáceas de pequeño tamaño, ¿qué características morfológicas o metodológicas te permiten diferenciar si se trata de agrupaciones plaquetarias reales o de un precipitado de azures de metileno?
 
-   [Respuesta del alumnado]
+  Los agregados plaquetarios presentan varias plaquetas agrupadas, con aspecto granular y cierta organización. En cambio, los precipitados de colorante suelen aparecer como partículas irregulares, sin estructura celular definida y distribuidas de forma aleatoria.
 
 **3. Conclusiones. Nitidez de estructuras citoplasmáticas y nucleares:** ¿En qué elementos formes específicos o estructuras celulares se aprecia con mayor claridad la ventaja del efecto Romanowsky de la tinción combinada?
 
-   [Respuesta del alumnado]
+  La ventaja del efecto Romanowsky se aprecia especialmente en los núcleos de los leucocitos, sus gránulos citoplasmáticos y las plaquetas, ya que permiten distinguir mejor sus características gracias al contraste entre tonalidades rosadas, azules y violetas.
 
 **4. Aprendizaje y transferencia. Bioseguridad y gestión de residuos químicos:** ¿Qué hábito o medida de seguridad de la manipulación de metanol y colorantes es más eficaz para reducir riesgos ambientales y laborales?
 
-   [Respuesta del alumnado]
+  La medida más importante es trabajar con metanol en una zona bien ventilada, utilizando guantes y bata, evitando su inhalación y el contacto con la piel. Además, los restos de colorantes y metanos deben depositarse en los contenedores específicos para los residuos químicos.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
