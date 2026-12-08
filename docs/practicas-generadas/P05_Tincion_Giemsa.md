@@ -122,15 +122,15 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada sobre el frotis de P03 / demostración / simulada / documental; describe]
-- **Origen de la sangre:** [Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura/SES / sangre capilar propia recogida en P03]
-- **Anticoagulante:** [EDTA / heparina / No consta]
-- **Código no identificativo del frotis P03:** [Completa]
+- **Nombre y apellidos:** Pablo Molano Sánchez
+- **Fecha real de realización:** 27/10/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Individual
+- **Rol o tarea principal:** Realización de frotis y tinción del mismo.
+- **Modalidad realmente realizada:** Real autorizada
+- **Origen de la sangre:** Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura
+- **Anticoagulante:** No consta
+- **Código no identificativo del frotis P03:** Se utiliza un nuevo frotis
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,15 +140,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Anota el instrumental previsto en el apartado 4 que utilizaste realmente] |
-| Equipos | [Anota los equipos previstos en el apartado 4 que utilizaste realmente] |
-| Reactivos/materiales | [Anota los reactivos y materiales previstos en el apartado 4 que utilizaste realmente] |
+| Instrumental | 1. Portaobjetos / 2. Puente de tinción / 3. Cubeta de vidrio / 4. Pipeta Pasteur / 5. Capilares / 6. Gradilla. |
+| Equipos | 1. Microscopio óptico |
+| Reactivos/materiales | 1. Muestra de banco de sangre / 2. Kit de tinción: agua destilada, metanol y colorante Giemsa. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Material desechable contaminado con sangre] | [Biológicos o infecciosos] |
-| [Portaobjetos roto contaminado, si lo hubiera] | [Punzocortantes] |
-| [Envase no contaminado que el centro permita] | [Urbanos o asimilables a los urbanos] |
+| Pipeta Pasteur / Frotis fallidos si hay. | Biológicos o infecciosos |
+| Portaobjetos.  | Punzocortantes |
+| Papel de filtro. | Urbanos o asimilables a los urbanos |
 
 Los restos de Giemsa, metanol y material con reactivo pueden requerir una ruta de residuo químico separada de las tres categorías de la tabla. Comprueba las FDS y las instrucciones del centro; no viertas reactivos al desagüe. Escribe «No aplica» en las filas que no correspondan.
 
@@ -160,9 +160,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe coloración, contraste, fondo, precipitados, artefactos y conservación celular. Remite al origen, anticoagulante y código no identificativo registrados en el apartado 7; anota control e incidencias. No formules diagnósticos.] |
+| Cálculos (si procede) | No se han hecho cálculos. Solución Giemsa ya preparada. |
+| Configuración de equipos (si procede) | Se utiliza un microscopio para la observación de la muestra después de teñirla. |
+| Características del producto o resultado final | No se observan artefactos en la muestra. Los eritrocitos aparecen de un color azulado, mientras que los leucocitos aparecen de un color violeta. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
