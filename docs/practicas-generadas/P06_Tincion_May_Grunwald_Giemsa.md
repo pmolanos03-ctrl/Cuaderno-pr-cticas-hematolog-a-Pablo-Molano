@@ -320,14 +320,14 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P06` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 10/11/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | Portaobjetos, puente de tinción, cristalizador, capilares, kit de tinción, agua destilada, microscopio, etc.|
+| Controles | Se siguen los controles especificados en la práctica para evitar errores en su realización. |
+| Resultado | Se utiliza microscopio óptico con todos los objetivos para encontrar los elementos formes de la sangre. |
+| Interpretación | Se diferencian los diferentes tipos de células sanguíneas, su color y su afinidad con el colorante. |
+| Incidencias y acciones | No se detectaron incidencias |
+| Ruta de residuos | Restos de tinción se desecha a contenedor específico como residuo químico. |
+| Estado de entrega | Entregado |
