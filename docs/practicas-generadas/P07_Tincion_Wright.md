@@ -102,14 +102,14 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Tinción real supervisada / demostración / imagen docente; describe]
-- **Origen de la muestra:** [Muestra residual cedida para docencia por el Banco de Sangre de Extremadura / sangre capilar propia / frotis docente]
-- **Código no identificativo y anticoagulante:** [Completa lo que conste, sin copiar datos personales o clínicos]
+- **Nombre y apellidos:** Pablo Molano Sánchez
+- **Fecha real de realización:** 1/12/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Individual
+- **Rol o tarea principal:** Preparación de la extensión y tinción de la misma.
+- **Modalidad realmente realizada:** Tinción real supervisada.
+- **Origen de la muestra:** Muestra residual cedida para docencia por el Banco de Sangre de Extremadura 
+- **Código no identificativo y anticoagulante:** Muestra del banco de sangre con anticoagulante EDTA.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
