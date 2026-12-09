@@ -119,15 +119,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | 1. Puente de tinción / 2. Portaobjetos / 3. Cubeta de vidrio / 4. Papel absorbente |
+| Equipos | Microscopio óptico. |
+| Reactivos/materiales | Colorante de Wright y solución de agua destilada y Wright. |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Restos de tinción  | Residuo químico se desecha a contenedor específico. |
+| Portaobjetos | Residuo cortante o punzante se desecha al contenedor amarillo. |
+
 
 Gestiona las soluciones de Wright y los líquidos de lavado como residuo químico según sus FDS y la ruta indicada por el centro; la tabla anterior no sustituye esa instrucción.
 
@@ -139,9 +139,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Microscopio/objetivos empleados; temporización y pH/dilución conforme al inserto, etiqueta o instrucciones del fabricante] |
-| Características del producto o resultado final | [Aspecto del frotis teñido: contraste, fondo, precipitados y conservación celular; origen de muestra, modalidad y limitaciones] |
+| Cálculos (si procede) | Se mezclan 1 mL de agua con 1 mL de colorante de Wright para hacer la solucón.|
+| Configuración de equipos (si procede) | Se utiliza microscopio óptico para observar los resultados de la tinción probando todos los objetivos, desde 4x hasta 40x. |
+| Características del producto o resultado final | El frotis se ve de un color azul oscuro. La muestra procede del Banco de Sangre. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
