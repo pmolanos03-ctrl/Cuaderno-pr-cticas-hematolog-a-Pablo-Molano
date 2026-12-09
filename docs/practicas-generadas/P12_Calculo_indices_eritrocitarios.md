@@ -111,14 +111,14 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Caso elegido:** [A / B / C / D; solo uno]
-- **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
+- **Nombre y apellidos:** Pablo Molano Sánchez
+- **Fecha real de realización:** 24/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Individual.
+- **Rol o tarea principal:** Cálculo de índices eritrocitarios.
+- **Modalidad realmente realizada:** Documental.
+- **Caso elegido:** B
+- **Código o descripción del material/dataset:** Caso ficticio.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -128,9 +128,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Calculadora básica, si se utiliza; de lo contrario, «No aplica»] |
+| Instrumental |Calculadora básica|
 | Equipos | No aplica; actividad documental sin analizador ni muestra. |
-| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
+| Reactivos/materiales | Tabla B. Cálculos en la propia tabla. |
 
 | Residuo previsto | Tipo |
 |---|---|
@@ -146,13 +146,13 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 |---|---|
 | Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
 | Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
-| Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
+| Características del producto o resultado final | Se obtiene un patrón macrocítico, con aumento de la variabilidad del tamaño eritrocitario y una CHCM dentro del intervalo orientativo. |
 
 ### Caso A
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,60 × 10¹²/L |
+| RBC |  | |  | 3,60 × 10¹²/L |
 | Hb |  |  |  | 80 g/L |
 | Hct |  |  |  | 28 % |
 | VCM |  |  |  |  |
@@ -165,14 +165,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 2,70 × 10¹²/L |
-| Hb |  |  |  | 100 g/L |
-| Hct |  |  |  | 30 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 19,0 fL |
-| RDW-CV |  |  |  |  |
+| RBC | Recuento de eritrocitos | Número de eritrocitos por litro de sangre | Dato facilitado | 2,70 × 10¹²/L |
+| Hb | Hemoglobina | Concentración de hemoglobina en sangre | Dato facilitado | 100 g/L |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por eritrocitos | Dato facilitado | 30 % |
+| VCM |Volumen corpuscular medio  | Volumen medio de los eritrocitos | (Hct x 10) / RCB | 111,1 fL |
+| HCM | Hemoglobina corpuscular media  | Cantidad media de hemoglobina por eritrocito | Hb / RCB | 37,0 pg |
+| CHCM | Concentración de hemoglobina corpuscular media | Concentración media de hemoglobina en el volumen eritrocitario | (Hb x 100) / Hct |  333,3 g/L|
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios | Mide la dispersión de los volúmenes de los eritrocitos respecto a la media | Dato facilitado | 19,0 fL |
+| RDW-CV | Coeficiente de variación de la distribución eritrocitaria | Expresa la variabilidad del tamaño de los eritrocitos en porcentaje | (DE_VCM / VCM) x 100 | 17,1 % |
 
 ### Caso C
 
@@ -208,19 +208,19 @@ La actividad es documental y no requiere fotografías de muestras, equipos ni pr
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No | No | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
 
-[Escribe aquí tu interpretación técnica.]
+El VCM de 111,1 fL indica macrocitosis y el RDW-CV de 17,1 % muestra una variación elevada del tamaño eritrocitario. La CHCM de 333,3 g/L es normal. La Hb (100 g/L), el hematocrito (30 %) y los eritrocitos (2,70 x 10¹²/L) están disminuidos respecto a los intervalos adultos habituales, siendo compatibles con un patrón de anemia macrocítica. Entre las posibles causas están el déficit de vitamina B12 o ácido fólico, alteraciones hepáticas o hipotiroidismo. No permite establecer un diagnóstico por sí solo.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿Has alcanzado el objetivo de calcular e interpretar el hemograma de serie roja del caso elegido? Justifica tu valoración a partir del patrón identificado, menciona patologías o causas que pueden cursar con él y explica por qué el hemograma aislado no permite establecer un diagnóstico.
 
-[Escribe aquí tu conclusión.]
+Se ha alcanzado el objetivo de calcular e interpretar los índices eritrocitarios. El caso presenta un patrón macrocítico con aumento del RDW-CV, que puede relacionarse con déficits de vitamina B12 o ácido fólico, entre otras causas. Sin embargo, el hemograma aislado no permite establecer un diagnóstico, por lo que sería necesarias pruebas complementarias.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -228,33 +228,33 @@ Responde individualmente a partir del caso que elegiste.
 
 **1. Cálculo:** ¿Qué comprobación te ayudó a detectar un posible error de unidades o de sustitución?
 
-   [Respuesta del alumnado]
+   Comprobar que RCB multiplicado por VCM y dividido entre 10 coincide con el hematocrito facilitado
 
 **2. Pruebas complementarias:** ¿Qué dato o prueba diagnóstica adicional tendría más valor para distinguir las causas que propusiste y por qué?
 
-   [Respuesta del alumnado]
+   La determinación de vitamina B12 y ácido fólico, porque permite detectar posibles déficits relacionados con la macrocitosis.
 
 **3. Extensión de sangre periférica:** ¿En tu caso concreto, sería de utilidad realizar una extensión, tinción y observación al microscopio? ¿Por qué?
 
-   [Respuesta del alumnado]
+   Sí  permitiría observar el tamaño y la morfología de los eritrocitos y detectar posibles alteraciones con macroovalocitos o neutrófilos hipersegmentados.
 
 **4. Parámetros:** ¿Qué dos parámetros de los anteriores consideras más importantes en el estudio de las anemias? ¿Por qué?
 
-   [Respuesta del alumnado]
+   Considero mas importantes el VCM y la Hb. el VCM permite clasificar la anemia según el tamaño de los eritrocitos y la Hb ayuda a valorar su concentración.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P12` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 24/11/2026 |
 | UD / RA / CE | `UD4 / RA03 / CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
 | Agrupamiento | Individual; una sola tabla de caso. |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Modalidad y origen de evidencia | Documental |
+| Materiales, equipo o fuente usados | Tabla de caso B, calculadora y material de escritura. |
+| Controles | Comprobación de fórmulas, unidades y coherencia del hematocrito |
+| Resultado | Índices eritrocitarios calculados en el apartado 9.1 |
+| Interpretación | Patrón macrocítico con RDW-CV elevado |
+| Incidencias y acciones | No se detectaron incidencias |
+| Ruta de residuos | Papel urbano o asimilable a urbano |
+| Estado de entrega | Entregado |
