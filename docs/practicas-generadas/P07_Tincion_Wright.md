@@ -206,7 +206,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_06_eritrocito.jpg`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
+- **Pie de foto:** La imagen es propia del alumnado. Se observan los eritrocitos de color rosado. No presentan núcleo.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_06_eritrocito.jpg)
@@ -217,7 +217,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_07_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** Presentan una coloración del núcleo violeta y se diferencian bien por tener un núcleo multilobulado.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_07_neutrofilo.jpg)
@@ -294,19 +294,19 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| No se han podido hacer las fotografías de algunas células en la observación al microscopio por falta de tiempo | [Completa] | [Completa] | [Sí / No; explica] |
+| No se han podido hacer las fotografías de algunas células en la observación al microscopio por falta de tiempo. | Falta de tiempo. | No se han aplicado medidas. | Sí, afectó al rellenado de la práctica. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la utilidad y los límites de una tinción hematológica y comparar preparaciones con trazabilidad de reactivo y origen. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Wright permite diferenciar las células sanguíneas según su afinidad por los colorantes, facilitando la observación de eritrocitos, leucocitos y plaquetas. La calidad de la preparación depende de la correcta proporción de colorante y tampón, los tiempos de tinción y el lavado. Sus resultados permiten estudiar la morfología celular, pero no identificar por sí solos enfermedades ni establecer diagnósticos.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+Se alcanzó el objetivo de conocer la utilidad de la tinción de Wright y su aplicación en la observación de células sanguíneas. La preparación permitió valorar la coloración y la conservación de las estructuras, aunque la interpretación estuvo condicionada por la calidad de la extensión y las condiciones del procedimiento realizado.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -314,19 +314,19 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Tiempos y dilución:** ¿Qué efecto podría tener sobre la tinción apartarse de los tiempos o de la proporción colorante:tampón indicados por el fabricante? Justifica tu respuesta con el resultado observado.
 
-   [Respuesta del alumnado]
+   Apartarse de los tiempos o de la proporción indicada puede provocar una tinción demasiado intensa o débil, dificultando la diferenciación celular. Por ello, es importante respetar las indicaciones del fabricante para obtener una coloración adecuada.
 
 **2. Interpretación. Precipitado o estructura celular:** Si observas partículas o un fondo teñido, ¿qué criterios de la preparación, el lavado y el colorante revisarías antes de interpretarlos como estructuras celulares?
 
-   [Respuesta del alumnado]
+   Revisaría la limpieza del portaobjetos, la calidad del lavado y el estado del colorante. También comprobaría si las partículas presentan una forma y distribución compatibles con estructuras antes de identificarlas como tales.
 
 **3. Conclusiones. Comparación de tinciones:** ¿Qué diferencia observable encuentras entre Wright y otra tinción hematológica trabajada? ¿Qué limitaciones impiden atribuirla únicamente al colorante?
 
-   [Respuesta del alumnado]
+   La tinción de Wright y la Giemsa permiten diferenciar células sanguíneas , aunque pueden presentar diferencias en la intensidad y tonalidad. Estas diferencias también pueden depender de los tiempos, las diluciones, el pH y la preparación de la muestra.
 
 **4. Aprendizaje y transferencia. Bioseguridad y residuos:** ¿Qué medida aplicarías para reducir la exposición a sangre, lancetas y colorantes, y cómo separarías los residuos generados?
 
-   [Respuesta del alumnado]
+  Utilizaría guantes y bata, evitaría el contacto directo con las muestras y desecharía las lancetas en contenedores específicos para objetos punzantes. Los materiales contaminados con sangre irían a residuos biosanitarios y los restos de colorantes a los contenedores destinados a residuos químicos.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -335,12 +335,12 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 | Identificador de práctica | `P07` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Tinción real autorizada. |
+| Materiales, equipo o fuente usados | Puente de tinción, cubeta de vidrio, portaobjetos, microscopio, kit de tinción de Wright, agua destilada. |
+| Controles | Se ha seguido los controles e instrucciones mencionados en el inicio de la práctica |
+| Resultado | Se calcula la mezcla de agua destilada y colorante de Wright y se utiliza el microscopio para la observación de estructuras sanguíneas. |
+| Interpretación | La tinción permite diferenciar las células por su morfología o color, pero no permiten el diagnóstico o el tratamiento de las enfermedades pueden provocarse. |
+| Incidencias y acciones | Falta de fotografías de células por falta de tiempo.  |
+| Ruta de residuos | Los restos de tinción líquidos desechados como residuos químicos a un contenedor específico. Portaobjetos desechados a contenedor amarillo de objetos punzantes o cortantes. |
+| Estado de entrega | Entragado. |
